@@ -1,7 +1,7 @@
 # Engenharia de Prompt e Aplicações em Ia
 Repositório para atividades da matéria de Engenharia de Prompt e Aplicações em Ia da faculdade UDF.
 
-<img width="941" height="241" alt="image" src="https://github.com/user-attachments/assets/42e52f18-36a1-46c8-afae-23b7bdc561ab" />
+![Orientação da Missão 1](imagens_atividade_1/instrucao_atividade_1.png)
 
 # 📸 Prompt – Geração de Imagem Hiper-Realista (Seguro para Políticas de direitos autorais)
 
@@ -29,6 +29,6 @@ Iluminação cinematográfica, foco nítido nos dois jogadores, fundo levemente 
 - Diretrizes técnicas de qualidade e estilo
 
 Resultado:
-<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/16280919-074d-4dc2-9fa3-b8f5adee509e" />
+![Resultado do Prompt](imagens_atividade_1/imagem_jogador_robo.png)
 
 
